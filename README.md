@@ -1,5 +1,5 @@
 # Temperature-and-humidity-monitoring-using-DHT11
-Aim 
+## Aim 
 To interface a DHT11 sensor with Arduino/ESP32 and display temperature and humidity values. 
 Learning Objectives 
 •	Understand sensor data acquisition. 
