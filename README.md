@@ -1,3 +1,4 @@
+
 # Temperature-and-humidity-monitoring-using-DHT11
 ## Aim 
 To interface a DHT11 sensor with Arduino/ESP32 and display temperature and humidity values. 
@@ -35,7 +36,7 @@ Program / Logic
 
 
 
-
+<img width="936" height="767" alt="734885157-40929eb1-6c67-42f9-92bb-760e2d24aa57" src="https://github.com/user-attachments/assets/285f0ef3-bf98-4ecf-8e5c-5c17dce1e9f0" />
 
 
 
